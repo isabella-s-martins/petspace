@@ -12,7 +12,6 @@ public string telaOculta ="Painel";
 
 
 
-public string filho
 
     public bool acabou = false;
 
