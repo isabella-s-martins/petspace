@@ -3,6 +3,7 @@ using TMPro;
 
 public class ObjectManager : MonoBehaviour
 {
+
     // Declara variável de referência para o texto de UI 
     public TextMeshProUGUI clickerCountText;
     
@@ -14,6 +15,10 @@ public class ObjectManager : MonoBehaviour
 
     // Declara variável de referência para o objeto (spawnpoint) 
     public GameObject spawnObject;
+
+     void Start(){
+        clickCount = 0;
+      }
 
     // Método para clique no objeto principal
     void OnMouseDown()
